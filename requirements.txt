@@ -1,7 +1,4 @@
-# TÜBİTAK 2204-A - Türkiye'de Tehdit Altındaki 55 Tür (cografya_55tur_tubitak2204a.py)
-# Not: Aşağıdakiler asgari sürümlerdir. Bu ortamda kurulum ve çalıştırma yapılamadığı için
-# bu sürümlerle uçtan uca test edilmedi; kod yalnızca sahte (stub) Streamlit/Plotly ile sınandı.
-streamlit>=1.40
+streamlit>=1.50
 pandas>=2.0
 numpy>=1.24
 scipy>=1.10

@@ -1,0 +1,56 @@
+﻿Tur_ID,Tur_Adi,Bilimsel_Adi,Tur_Grubu,Bolge,Iller,IUCN_Kategorisi,Endemik,Tehdit_Metni
+1,Kafkas Semenderi,Mertensiella caucasica,Amfibi,Karadeniz,"Artvin, Rize, Trabzon, Giresun, Ordu, Gümüşhane, Bayburt, Kars",VU,False,HES ve dere yatağı tahribatı; amfibi biyoindikatörü
+2,Karadeniz Somonu,Salmo labrax,Balık,Karadeniz,"Trabzon, Rize",LC,False,"Akarsu kirliliği, aşırı avlanma ve bentler"
+3,Kuzey Anadolu Engereği,Vipera barani,Sürüngen,Karadeniz,"Sakarya, Bolu, Zonguldak, Bursa, Ordu, Trabzon",NT,True,Biyokaçakçılık ve orman tabanı mikro-habitat kaybı
+4,Sivri Sümbül,Hyacinthella acutiloba,Bitki,İç Anadolu,Sivas,VU,True,Alpin çayırların tahribi ve aşırı otlatma
+5,Abant Alası,Salmo abanticus,Balık,Karadeniz,Bolu,VU,True,Abant Gölü mikro-havzasında ötrofikasyon ve kirlilik
+6,Doğu Karadeniz Sıvacısı,Sitta krueperi,Kuş,Akdeniz,"Antalya, Mersin, Niğde",LC,False,Yaşlı ibreli ormanlara bağımlı kuş türü
+7,Çengel Boynuzlu Dağ Keçisi,Rupicapra rupicapra,Memeli,Karadeniz,"Artvin, Rize",LC,False,Kaçak avcılık ve yüksek dağ habitat bölünmesi
+8,Çatalca Peygamber Çiçeği,Centaurea hermannii,Bitki,Marmara,İstanbul,CR,True,İstanbul-Çatalca hattında kentsel genişleme ve otoyollar
+9,Vagner Engereği,Montivipera wagneri,Sürüngen,Doğu Anadolu,Kars,CR,False,Vadi tabanlarında taş ocakları ve yasa dışı toplama
+10,Akdeniz Foku,Monachus monachus,Memeli,Akdeniz,"Muğla, Antalya, Mersin",VU,False,"Kıyı mağaralarının kaybı, deniz kirliliği ve ağ kazaları"
+11,Kazdağı Göknarı,Abies nordmanniana subsp. equi-trojani,Bitki,Marmara,"Çanakkale, Balıkesir, Bursa",EN,True,"Kazdağı relikt orman ekosistemi, yangın ve kuraklık"
+12,Karadeniz Muturu,Phocoena phocoena relicta,Memeli,Karadeniz,"Samsun, Sinop, Zonguldak",EN,False,Yoğun denizel trafik ve ağlara kazara yakalanma
+13,İstanbul Kardeleni,Galanthus plicatus subsp. byzantinus,Bitki,Marmara,İstanbul,LC,True,Ticarî soğan sökümü ve ormanlık alan tahribatı
+14,Kara Akbaba,Aegypius monachus,Kuş,Marmara,"Balıkesir, Bursa",NT,False,Zehirli et yemleme ve yaşlı çam ormanlarının kesimi
+15,Beyşehir Kurbağası,Pelophylax caralitanus,Amfibi,Akdeniz,"Konya, Isparta, Denizli, Burdur, Afyon",VU,True,Göller Bölgesi/Marmara sulak alan kurutulması ve kirlilik
+16,Anadolu Parsı,Panthera pardus tulliana,Memeli,Ege,"Muğla, Antalya",EN,False,Tepe yırtıcı; biyolojik koridor kopukluğu ve kaçak av
+17,Likya Orkidesi,Ophrys lycia,Bitki,Akdeniz,Antalya,CR,True,Salep amaçlı aşırı yumru toplama ve makilik tahribatı
+18,Likya Semenderi,Lyciasalamandra billae,Amfibi,Akdeniz,Antalya,CR,True,"Karstik dar habitat, orman yangınları ve turizm"
+19,Milas Lalesi,Tulipa cinnabarina subsp. toprakii,Bitki,Ege,Muğla,CR,True,Tarla/zeytinlik açma ve kontrolsüz soğan toplama
+20,Sığla Ağacı,Liquidambar orientalis,Bitki,Ege,"Muğla, Aydın, Antalya, Isparta, Burdur",EN,False,Taşkın taban suyu çekilmesi ve tarımsal drenaj
+21,Alageyik,Dama dama,Memeli,Akdeniz,Antalya,LC,False,"Genetik darboğaz, kaçak avlanma ve alan daralması"
+22,Datça Hurması,Phoenix theophrasti,Bitki,Ege,"Muğla, Antalya",NT,False,Kıyı kanyonlarında sınırlı yayılış ve yangın riski
+23,Büyük Menderes Yılanı,Zamenis hohenackeri (syn. Elaphe hohenackeri),Sürüngen,Doğu Anadolu,"Ağrı, Muğla",LC,False,Vadi habitatı parçalanması ve insan baskısı
+24,Anadolu Engereği,Vipera anatolica,Sürüngen,Akdeniz,Antalya,CR,True,"Çok dar karstik yayılış (Kohu Dağı), aşırı otlatma ve kaçakçılık"
+25,Toros Kurbağası,Rana holtzi,Amfibi,Akdeniz,"Niğde, Mersin",CR,True,Bolkar buzul göllerine istilacı balık salınımı ve turizm
+26,Anadolu Dikenli Faresi,Acomys cilicicus,Memeli,Akdeniz,Mersin,DD,True,Çukurova sahil bandında yapılaşma ve tarım açma
+27,Sultan Sazlığı Dişli Sazancığı,Aphanius danfordii,Balık,İç Anadolu,Kayseri,CR,True,"Kıyı lagünlerinde kuraklık, aşırı tuzlanma ve kirlilik"
+28,Caretta Caretta,Caretta caretta,Sürüngen,Akdeniz,"Antalya, Muğla, Mersin, Adana, Hatay",LC,False,Yuvalama kumsallarında insan kullanımı ve yapay ışık
+29,Silifke Kekiği,Origanum minutiflorum,Bitki,Akdeniz,"Isparta, Antalya",EN,True,Ticari aşırı toplama ve taş ocakları tahribatı
+30,Küçük Akbaba,Neophron percnopterus,Kuş,Akdeniz,"Hatay, Kahramanmaraş",EN,False,Zehirli karkaslar ve enerji hatlarına çarpma
+31,Bozkır Kartalı,Aquila nipalensis,Kuş,Akdeniz,Hatay,EN,False,Açık mera dönüşümü ve enerji nakil hatları
+32,Hatay Semenderi,Salamandra infraimmaculata,Amfibi,Akdeniz,"Hatay, Adana, Mersin, Malatya, Bitlis, Erzincan, Konya",NT,False,Nemli vadi tabanlarının kuruması ve kirlilik
+33,Yanardöner Çiçeği,Centaurea tchihatcheffii,Bitki,İç Anadolu,Ankara,CR,True,Ankara Gölbaşı havzasında konutlaşma ve herbisitler
+34,Eber Sarısı,Vuralia turcica (syn. Thermopsis turcica),Bitki,Ege,Afyon,CR,True,Eber-Akşehir gölleri kuraklığı; bataklık drenajı
+35,Pisidia Çan Çiçeği,Campanula iconia,Bitki,İç Anadolu,Konya,CR,False,Taş ocakları ve yol genişletme çalışmaları
+36,Tuz Gölü Fare Otu,Nonea persica,Bitki,İç Anadolu,"Konya, Aksaray",CR,False,Tuzcul bozkırların sürülmesi ve yeraltı suyu çöküşü
+37,Konya Dişli Sazancığı,Aphanius iconii,Balık,Akdeniz,"Isparta, Konya, Antalya",NE,True,Kapalı havza göl/kaynak sularının kuruması ve drenaj
+38,Anadolu Yabani Koyunu,Ovis gmelinii anatolica,Memeli,İç Anadolu,Konya,EN,True,Bozdağ üretme sahasında genetik darboğaz ve çit baskısı
+39,Ankara Çiğdemi,Crocus ancyrensis,Bitki,İç Anadolu,Ankara,VU,True,Kentsel yerleşim ve doğal mera dönüşümü
+40,Anadolu Benekli Semenderi,Neurergus strauchii,Amfibi,Doğu Anadolu,"Elazığ, Malatya, Bingöl, Bitlis, Van, Siirt, Batman, Diyarbakır, Adıyaman",VU,True,Temiz pınarların borulara alınması ve kuraklık
+41,Toy,Otis tarda,Kuş,İç Anadolu,"Konya, Aksaray",EN,False,Geniş bozkır habitat parçalanması ve tarımsal biçerdöverler
+42,Ağrı Dağı Sümbülü,Bellevalia chionophila,Bitki,Doğu Anadolu,Ağrı,CR,False,Volkanik taşlık zeminlerde aşırı otlatma ve erozyon
+43,Van Gölü İnci Kefali,Alburnus tarichi,Balık,Doğu Anadolu,"Van, Bitlis",NT,True,Üreme göçünde kaçak avlanma ve dere bentleri
+44,Kafkas Kekliği,Tetraogallus caspius,Kuş,Doğu Anadolu,"Ağrı, Van, Mersin, Niğde",LC,False,Alpin dağlık kuşakta iklim krizi ve kaçak av
+45,Sakallı Akbaba,Gypaetus barbatus,Kuş,Doğu Anadolu,"Erzurum, Kars",NT,False,Zehirlenme ve sarp kayalık kanyon rahatsızlıkları
+46,Van Kertenkelesi,Darevskia sapphirina,Sürüngen,Doğu Anadolu,"Van, Ağrı",LC,True,Taşlık volkanik zeminlerin bozulması ve taş toplama
+47,Van Gölü Martısı,Larus armenicus,Kuş,Doğu Anadolu,"Van, Ardahan, Aksaray",LC,False,Adalardaki üreme alanlarında su seviyesi değişimi
+48,Harran Sümbülü,Bellevalia harranensis,Bitki,Güneydoğu Anadolu,Şanlıurfa,CR,False,"Yoğun sulu tarım, aşırı gübreleme ve drenaj"
+49,Fırat Kaplumbağası,Rafetus euphraticus,Sürüngen,Güneydoğu Anadolu,"Şanlıurfa, Adıyaman",EN,False,Barajlar sebebiyle yuvalama kumsallarının batması
+50,Kelaynak,Geronticus eremita,Kuş,Güneydoğu Anadolu,Şanlıurfa,EN,False,Tarım ilaçları (pestisitler) ve istasyon bağımlılığı
+51,Şah Kartal,Aquila heliaca,Kuş,Güneydoğu Anadolu,"Şanlıurfa, Mardin",VU,False,Yaşlı yuvalama ağaçlarının kaybı ve tarım zehirleri
+52,Mezopotamya Alabalığı,Salmo tigridis,Balık,Doğu Anadolu,Van,DD,True,Dicle kollarında bentler ve su sıcaklığının yükselmesi
+53,Mezopotamya Engereği,Macrovipera lebetina,Sürüngen,Güneydoğu Anadolu,"Şanlıurfa, Diyarbakır, Siirt, Gaziantep",LC,False,Vadi habitatı değişimi ve korku kaynaklı itlaf
+54,Güneydoğu Anadolu Sazanı,Barbus esocinus,Balık,Güneydoğu Anadolu,"Diyarbakır, Batman, Şanlıurfa",VU,False,Fırat-Dicle havzasında baraj bariyerleri ve aşırı avlanma
+55,Çizgili Sırtlan,Hyaena hyaena,Memeli,Güneydoğu Anadolu,"Şanlıurfa, Hatay",NT,False,"İkincil zehirlenme, mağara tahribatı ve kaçak av"
