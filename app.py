@@ -1513,7 +1513,7 @@ elif menu == "İstatistik ve Hipotez Testleri":
         a = d[d["Endemik"]]["Siddet_Puani"].to_numpy()
         b = d[~d["Endemik"]]["Siddet_Puani"].to_numpy()
         u, p = stats.mannwhitneyu(a, b, alternative="two-sided")
-        r = 1 - 2 * u / (len(a) * len(b))
+        r = 2 * u / (len(a) * len(b)) - 1
         st.markdown(f"Endemik n = {len(a)} (ortalama {a.mean():.2f}) | Endemik değil n = {len(b)} (ortalama {b.mean():.2f}) | "
                     f"Mann-Whitney U = {u:.1f} | p = {p:.4f} | etki büyüklüğü (rank-biserial) = {r:.2f} | **{yorum(p)}**")
         grafik(px.box(d, x="Endemik_Durum", y="Siddet_Puani", points="all", hover_name="Tur_Adi", title="Endemizm ve tehdit şiddeti"))
